@@ -1,0 +1,1582 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta author="HostMeerkat.co.uk">
+    <title>HostMeerkat</title>
+
+    <!-- SEO for Homepage -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:locale" content="en_us"/>
+    <meta name="og:description" content="" />
+    <meta name="keywords" content="">
+    <meta name="theme-color" content="#2b2f32"/>
+    <meta property="og:site_name" content="HostMeerKat"/>
+    <meta property="og:url" content="https://hostmeerkat.co.uk"/>
+    <meta name="og:image" content="https://hostmeerkat.cloud/assets/images/ogimage.png"/>
+    <meta name="og:image:width" content="1200">
+    <meta name="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png"/>
+
+    <!-- Bootstrap v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+        
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Poppins Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"> 
+
+    <!-- OWL Slider v2.3.4 -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!--fontawsome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!--Start of Tawk-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6a0649dccea0611c326e1a97/1jpf0pk6k';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk-->
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/customize.css">
+
+    <style>
+        .hero-animation{
+          position:relative;
+          width:100%;
+          max-width:660px;
+          height:520px;
+          margin:auto;
+        }
+
+        /* ---------- AMBIENT GLOW ---------- */
+        .ha-glow{
+          position:absolute;
+          border-radius:50%;
+          filter:blur(90px);
+          pointer-events:none;
+          opacity:.5;
+        }
+        .ha-glow-1{
+          width:320px;height:320px;
+          background:rgba(47,134,255,.35);
+          top:-20px;left:40px;
+          animation:haPulse 7s ease-in-out infinite;
+        }
+        .ha-glow-2{
+          width:260px;height:260px;
+          background:rgba(123,97,255,.3);
+          bottom:10px;right:30px;
+          animation:haPulse 6s ease-in-out infinite 1.5s;
+        }
+        .ha-glow-3{
+          width:180px;height:180px;
+          background:rgba(0,212,255,.2);
+          top:50%;left:50%;
+          transform:translate(-50%,-50%);
+          animation:haPulse 8s ease-in-out infinite 3s;
+        }
+
+        /* ---------- GRID FLOOR ---------- */
+        .ha-grid{
+          position:absolute;
+          bottom:0;left:50%;
+          transform:translateX(-50%) perspective(600px) rotateX(65deg);
+          width:700px;height:340px;
+          background:
+            linear-gradient(rgba(47,134,255,.06) 1px,transparent 1px),
+            linear-gradient(90deg,rgba(47,134,255,.06) 1px,transparent 1px);
+          background-size:44px 44px;
+          mask-image:radial-gradient(ellipse 70% 80% at center,#000 30%,transparent 70%);
+          -webkit-mask-image:radial-gradient(ellipse 70% 80% at center,#000 30%,transparent 70%);
+          opacity:.6;
+          pointer-events:none;
+        }
+
+        /* ---------- CENTRAL HUB ---------- */
+        .ha-hub{
+          position:absolute;
+          width:130px;height:130px;
+          top:50%;left:50%;
+          transform:translate(-50%,-50%);
+          z-index:10;
+        }
+
+        .ha-hub-core{
+          width:100%;height:100%;
+          border-radius:28px;
+          background:
+            linear-gradient(135deg,rgba(47,134,255,.25),rgba(123,97,255,.2));
+          border:1px solid rgba(47,134,255,.35);
+          backdrop-filter:blur(20px);
+          display:flex;align-items:center;justify-content:center;
+          position:relative;
+          animation:haFloat 5s ease-in-out infinite;
+          box-shadow:
+            0 0 60px rgba(47,134,255,.15),
+            0 25px 50px rgba(0,0,0,.4),
+            inset 0 1px 0 rgba(255,255,255,.08);
+        }
+
+        .ha-hub-core i{
+          font-size:42px;
+          background:linear-gradient(135deg,#5ab2ff,#a78bfa);
+          -webkit-background-clip:text;
+          -webkit-text-fill-color:transparent;
+          filter:drop-shadow(0 0 18px rgba(90,178,255,.5));
+        }
+
+        /* Hub ring pulse */
+        .ha-hub-ring{
+          position:absolute;
+          inset:-18px;
+          border-radius:38px;
+          border:1px solid rgba(47,134,255,.15);
+          animation:haRingPulse 3s ease-in-out infinite;
+        }
+        .ha-hub-ring:nth-child(2){
+          inset:-34px;
+          border-radius:46px;
+          animation-delay:.8s;
+          border-color:rgba(123,97,255,.1);
+        }
+
+        /* ---------- SERVER NODES ---------- */
+        .ha-node{
+          position:absolute;
+          width:100px;height:130px;
+          border-radius:20px;
+          background:
+            linear-gradient(180deg,rgba(20,30,60,.95),rgba(10,16,35,.98));
+          border:1px solid rgba(47,134,255,.12);
+          box-shadow:
+            0 20px 45px rgba(0,0,0,.45),
+            inset 0 1px 0 rgba(255,255,255,.04);
+          display:flex;flex-direction:column;
+          align-items:center;justify-content:center;
+          gap:10px;
+          z-index:5;
+          backdrop-filter:blur(10px);
+        }
+
+        .ha-node::after{
+          content:'';
+          position:absolute;
+          top:-1px;left:20%;right:20%;
+          height:2px;
+          background:linear-gradient(90deg,transparent,rgba(47,134,255,.5),transparent);
+          border-radius:2px;
+        }
+
+        .ha-node-bar{
+          width:54px;height:4px;
+          border-radius:99px;
+          position:relative;
+          overflow:hidden;
+          background:rgba(255,255,255,.06);
+        }
+
+        .ha-node-bar::after{
+          content:'';
+          position:absolute;
+          top:0;left:0;
+          height:100%;
+          border-radius:99px;
+          animation:haBarFill 3s ease-in-out infinite;
+        }
+
+        .ha-node:nth-child(1){top:60px;left:40px;animation:haFloat 6s ease-in-out infinite}
+        .ha-node:nth-child(2){top:30px;right:160px;animation:haFloat 5s ease-in-out infinite .5s}
+        .ha-node:nth-child(3){top:80px;right:30px;animation:haFloat 7s ease-in-out infinite 1s}
+        .ha-node:nth-child(4){bottom:70px;left:100px;animation:haFloat 5.5s ease-in-out infinite 1.5s}
+        .ha-node:nth-child(5){bottom:50px;right:90px;animation:haFloat 6.5s ease-in-out infinite 2s}
+
+        /* Bar color variants */
+        .ha-node:nth-child(1) .ha-node-bar::after{background:linear-gradient(90deg,#2f86ff,#5ab2ff);width:78%}
+        .ha-node:nth-child(2) .ha-node-bar::after{background:linear-gradient(90deg,#7b61ff,#a78bfa);width:92%}
+        .ha-node:nth-child(3) .ha-node-bar::after{background:linear-gradient(90deg,#00d4ff,#06b6d4);width:65%}
+        .ha-node:nth-child(4) .ha-node-bar::after{background:linear-gradient(90deg,#2f86ff,#5ab2ff);width:85%}
+        .ha-node:nth-child(5) .ha-node-bar::after{background:linear-gradient(90deg,#7b61ff,#a78bfa);width:70%}
+
+        /* Node status LED */
+        .ha-node-led{
+          width:6px;height:6px;
+          border-radius:50%;
+          background:#22c55e;
+          box-shadow:0 0 10px rgba(34,197,94,.6);
+          animation:haLedBlink 2.5s ease-in-out infinite;
+        }
+
+        /* ---------- CONNECTION LINES (SVG) ---------- */
+        .ha-connections{
+          position:absolute;
+          inset:0;
+          z-index:4;
+          pointer-events:none;
+        }
+
+        .ha-conn-line{
+          stroke:url(#connGrad);
+          stroke-width:1.5;
+          fill:none;
+          opacity:.3;
+        }
+
+        .ha-conn-particle{
+          fill:#5ab2ff;
+          filter:drop-shadow(0 0 4px rgba(90,178,255,.8));
+        }
+
+        /* ---------- FLOATING ICON BADGES ---------- */
+        .ha-badge{
+          position:absolute;
+          width:56px;height:56px;
+          border-radius:16px;
+          display:flex;align-items:center;justify-content:center;
+          z-index:12;
+          box-shadow:0 16px 35px rgba(0,0,0,.35);
+          border:1px solid rgba(255,255,255,.1);
+        }
+
+        .ha-badge i{
+          font-size:22px;
+          color:#fff;
+        }
+
+        .ha-badge-shield{
+          background:linear-gradient(135deg,#2f86ff,#7b61ff);
+          bottom:100px;left:60px;
+          animation:haBadgeFloat 6s ease-in-out infinite;
+        }
+
+        .ha-badge-lock{
+          background:linear-gradient(135deg,rgba(30,40,70,.9),rgba(20,28,55,.95));
+          border-color:rgba(0,212,255,.2);
+          top:40px;right:60px;
+          animation:haBadgeFloat 5s ease-in-out infinite 1s;
+        }
+
+        .ha-badge-bolt{
+          background:linear-gradient(135deg,#ff8a2d,#ff6f1a);
+          bottom:60px;right:40px;
+          animation:haBadgeFloat 7s ease-in-out infinite 2s;
+        }
+
+        .ha-badge-cloud{
+          background:linear-gradient(135deg,rgba(20,30,55,.92),rgba(15,22,45,.95));
+          border-color:rgba(47,134,255,.2);
+          top:70px;left:155px;
+          animation:haBadgeFloat 5.5s ease-in-out infinite .5s;
+        }
+
+        /* ---------- ORBIT RING ---------- */
+        .ha-orbit{
+          position:absolute;
+          width:380px;height:380px;
+          top:50%;left:50%;
+          transform:translate(-50%,-50%);
+          border-radius:50%;
+          border:1px dashed rgba(47,134,255,.08);
+          animation:haOrbitSpin 40s linear infinite;
+          z-index:3;
+          pointer-events:none;
+        }
+
+        .ha-orbit-dot{
+          position:absolute;
+          width:8px;height:8px;
+          border-radius:50%;
+          background:#2f86ff;
+          box-shadow:0 0 14px rgba(47,134,255,.6);
+        }
+
+        .ha-orbit-dot:nth-child(1){top:-4px;left:50%;transform:translateX(-50%)}
+        .ha-orbit-dot:nth-child(2){bottom:-4px;left:50%;transform:translateX(-50%)}
+        .ha-orbit-dot:nth-child(3){top:50%;right:-4px;transform:translateY(-50%)}
+
+        /* ---------- PARTICLE FIELD ---------- */
+        .ha-particles{
+          position:absolute;
+          inset:0;
+          z-index:2;
+          pointer-events:none;
+          overflow:hidden;
+        }
+
+        .ha-particle{
+          position:absolute;
+          width:2px;height:2px;
+          background:#5ab2ff;
+          border-radius:50%;
+          opacity:0;
+          animation:haParticleRise linear infinite;
+        }
+
+        .ha-particle:nth-child(1){left:15%;animation-duration:8s;animation-delay:0s}
+        .ha-particle:nth-child(2){left:30%;animation-duration:6s;animation-delay:1s}
+        .ha-particle:nth-child(3){left:45%;animation-duration:9s;animation-delay:2s}
+        .ha-particle:nth-child(4){left:60%;animation-duration:7s;animation-delay:0.5s}
+        .ha-particle:nth-child(5){left:75%;animation-duration:8.5s;animation-delay:3s}
+        .ha-particle:nth-child(6){left:85%;animation-duration:6.5s;animation-delay:1.5s}
+        .ha-particle:nth-child(7){left:20%;animation-duration:10s;animation-delay:4s}
+        .ha-particle:nth-child(8){left:55%;animation-duration:7.5s;animation-delay:2.5s}
+
+        /* ============ KEYFRAMES ============ */
+
+        @keyframes haPulse{
+          0%,100%{transform:translate(0,0) scale(1);opacity:.5}
+          50%{transform:translate(5px,-8px) scale(1.08);opacity:.65}
+        }
+
+        @keyframes haFloat{
+          0%,100%{transform:translateY(0)}
+          50%{transform:translateY(-12px)}
+        }
+
+        @keyframes haRingPulse{
+          0%,100%{opacity:.4;transform:scale(1)}
+          50%{opacity:.15;transform:scale(1.06)}
+        }
+
+        @keyframes haBarFill{
+          0%,100%{opacity:.7}
+          50%{opacity:1}
+        }
+
+        @keyframes haLedBlink{
+          0%,100%{opacity:1}
+          50%{opacity:.3}
+        }
+
+        @keyframes haBadgeFloat{
+          0%,100%{transform:translateY(0) rotate(0deg)}
+          33%{transform:translateY(-8px) rotate(2deg)}
+          66%{transform:translateY(-4px) rotate(-1deg)}
+        }
+
+        @keyframes haOrbitSpin{
+          from{transform:translate(-50%,-50%) rotate(0deg)}
+          to{transform:translate(-50%,-50%) rotate(360deg)}
+        }
+
+        @keyframes haParticleRise{
+          0%{
+            transform:translateY(100%) scale(0);
+            opacity:0;
+          }
+          10%{opacity:.6}
+          90%{opacity:.4}
+          100%{
+            transform:translateY(-520px) scale(1);
+            opacity:0;
+          }
+        }
+
+        @keyframes haDataPulse{
+          0%{offset-distance:0%}
+          100%{offset-distance:100%}
+        }
+
+        /* ============ RESPONSIVE ============ */
+        /* Keep your existing responsive scale rules.
+           These mirror what you had: */
+
+        @media(max-width:1024px){
+          .hero-animation{max-width:580px;height:460px}
+        }
+
+        @media(max-width:992px){
+          .hero-animation{transform:scale(.85);height:420px}
+        }
+
+        @media(max-width:767px){
+          .hero-animation{transform:scale(.65);height:380px}
+          .ha-badge-cloud{display:none}
+        }
+
+        @media(max-width:575px){
+          .hero-animation{transform:scale(.55);height:340px}
+        }
+        
+        
+        /* ====== HERO ANIMATION (3D server) — CSS START ====== */
+.hmk-hero{
+  position:relative;width:560px;max-width:100%;
+  filter:drop-shadow(0 40px 60px rgba(0,0,0,.55));
+  transition:transform .3s ease-out;
+}
+.hp-scene{animation:hpFloat 7s ease-in-out infinite}
+.hp-scene svg{display:block;width:100%;height:auto;overflow:visible}
+ 
+/* svg element animations */
+.amb{transform-box:fill-box;transform-origin:center;animation:hpGlow 9s ease-in-out infinite}
+.amb.a2{animation-duration:11s;animation-delay:-3s}
+.amb.a3{animation-duration:13s;animation-delay:-6s}
+.led{animation:hpBlink 2.2s ease-in-out infinite}
+.led-h{transform-box:fill-box;transform-origin:center;animation:hpHalo 2.2s ease-in-out infinite}
+.seam{animation:hpSeam 3.4s ease-in-out infinite}
+.scan{animation:hpScan 4.6s cubic-bezier(.4,0,.2,1) infinite}
+.dust{transform-box:fill-box;transform-origin:center;animation:hpDust 8s linear infinite}
+ 
+@keyframes hpFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+@keyframes hpGlow{0%,100%{opacity:.32;transform:scale(1)}50%{opacity:.52;transform:scale(1.12)}}
+@keyframes hpBlink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes hpHalo{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.12;transform:scale(.7)}}
+@keyframes hpSeam{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes hpScan{0%{transform:translateY(-170px);opacity:0}12%{opacity:.9}88%{opacity:.9}100%{transform:translateY(360px);opacity:0}}
+@keyframes hpDust{0%{transform:translateY(20px);opacity:0}20%{opacity:.9}80%{opacity:.9}100%{transform:translateY(-130px);opacity:0}}
+ 
+/* glass cards */
+.hp-card{
+  position:absolute;display:flex;align-items:center;gap:11px;
+  padding:13px 16px;border-radius:16px;
+  background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.04));
+  border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:0 20px 38px -14px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.22);
+}
+.hp-card .ic{
+  width:40px;height:40px;border-radius:12px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-size:16px;color:#fff;
+  box-shadow:0 8px 16px -6px rgba(0,0,0,.5);
+}
+.hp-card .tx b{display:block;color:#fff;font-size:13px;font-weight:600;line-height:1.2}
+.hp-card .tx span{color:rgba(255,255,255,.6);font-size:10.5px}
+ 
+/* ---- NEW: AI Optimisation card with radial gauge (replaces Page Speed) ---- */
+.hp-card.card-ai{top:6%;right:-7%;animation:hpCard 5.5s ease-in-out infinite}
+.hp-gauge{position:relative;width:46px;height:46px;flex-shrink:0}
+.hp-gauge svg{width:46px;height:46px;display:block}
+.hp-gauge .g-track{fill:none;stroke:rgba(255,255,255,.12);stroke-width:5}
+.hp-gauge .g-fill{fill:none;stroke:url(#aiGauge);stroke-width:5;stroke-linecap:round;
+  stroke-dasharray:126;stroke-dashoffset:126;transform:rotate(-90deg);transform-origin:center;
+  animation:hpGauge 3.4s ease-in-out infinite}
+.hp-gauge .g-num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff}
+.hp-card.card-ai .tx b{display:flex;align-items:center;gap:5px}
+.hp-card.card-ai .tx b .spark{width:11px;height:11px;
+  background:linear-gradient(135deg,#9bf3fb,#8b5cf6);
+  clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);
+  animation:hpTwinkle 2.4s ease-in-out infinite}
+@keyframes hpGauge{0%{stroke-dashoffset:126}55%,100%{stroke-dashoffset:34}}
+@keyframes hpTwinkle{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.45;transform:scale(.8) rotate(90deg)}}
+ 
+.card-ssl{top:44%;left:-9%;animation:hpCard 6.8s ease-in-out infinite reverse}
+.card-ssl .ic{background:linear-gradient(135deg,#22d07e,#13a3a8)}
+.card-up{bottom:13%;right:-5%;animation:hpCard 7.6s ease-in-out infinite}
+.card-up .ic{background:linear-gradient(135deg,#2f7bff,#16d3e0)}
+@keyframes hpCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+ 
+.hp-pill{
+  position:absolute;left:4%;bottom:8%;
+  display:flex;align-items:center;gap:7px;padding:8px 13px;border-radius:30px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  font-size:11px;font-weight:600;color:#fff;animation:hpCard 6s ease-in-out infinite;
+}
+.hp-pill .dot{width:8px;height:8px;border-radius:50%;background:#22d07e;box-shadow:0 0 8px #22d07e;animation:hpBlink 1.6s infinite}
+ 
+/* ============ RESPONSIVE — desktop down to small phones ============ */
+@media(max-width:1199px){
+  .hmk-hero{width:500px}
+}
+@media(max-width:991px){
+  /* tablets: shrink a little, pull floating cards inward so nothing clips */
+  .hmk-hero{width:430px}
+  .hp-card{padding:10px 12px;gap:9px;border-radius:14px}
+  .hp-card .ic{width:34px;height:34px;font-size:14px}
+  .hp-card .tx b{font-size:11.5px}
+  .hp-card .tx span{font-size:9.5px}
+  .hp-gauge,.hp-gauge svg{width:40px;height:40px}
+  .card-ai{top:4%;right:-2%}
+  .card-ssl{top:44%;left:-3%}
+  .card-up{bottom:11%;right:-1%}
+  .hp-pill{left:2%;bottom:6%}
+}
+@media(max-width:767px){
+  /* phones: cards sit fully inside, smaller, parallax disabled via JS below */
+  .hmk-hero{width:340px;filter:drop-shadow(0 24px 36px rgba(0,0,0,.5))}
+  .card-ai{top:1%;right:3%}
+  .card-ssl{top:42%;left:2%}
+  .card-up{bottom:9%;right:3%}
+  .hp-card .tx span{display:none}        /* keep cards compact on small screens */
+  .card-ssl .tx span,.card-up .tx span{display:none}
+}
+@media(max-width:479px){
+  .hmk-hero{width:290px; margin:0 auto;}        .hp-pill {
+        left: -6%;
+    }
+  .hp-card{padding:8px 10px}
+  .hp-card .ic{width:30px;height:30px;font-size:12px}
+  .hp-card .tx b{font-size:10.5px}
+  .hp-gauge,.hp-gauge svg{width:34px;height:34px}
+  .hp-gauge .g-num{font-size:10px}
+  .hp-pill{font-size:10px;padding:6px 10px}
+}
+@media(prefers-reduced-motion:reduce){.hmk-hero *{animation:none!important}}
+/* ====== HERO ANIMATION (3D server) — CSS END ====== */
+    </style>
+
+</head>
+<body>
+    <!-- Sale Banner -->
+    <div class="sale_banner">
+    <div class="container-fluid container-custom">
+        <div class="row d-flex justify-content-between">
+            <div class="col-lg-4 d-flex align-items-center">
+                <div class="d-flex align-items-center mr-auto sale_banner-left">
+                    <span class="sale-l">15% Discount off First month</span>
+                </div>
+            </div>
+            <div class="col-lg-4 d-flex align-items-center">
+                <div class="d-flex align-items-center mx-auto sale_banner-center">
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-d" class="mr-1"></span>Days</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-h" class="mr-1"></span>Hours</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-m" class="mr-1"></span>Minutes</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-s" class="mr-1"></span>Seconds</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 d-flex justify-content-between">
+                <div class="d-flex align-items-center ms-auto sale_banner-right">
+                    <div class="sale-r" id="btnCode"><i class="fa-solid fa-paperclip"></i><span id="couponCode">Type15</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    
+    <div class="object_1 text-center">
+        <img src="assets/images/vector_object_1.png" class="img-fluid">
+    </div>
+    
+    <!-- Navbar -->
+    <nav id="fixedR" class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid container-custom">
+        <a class="navbar-brand text-white" href="index.html">
+            <div class="d-flex">
+                <img class="mr-2" src="assets/images/logo.png">
+                <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarType" aria-controls="navbarType" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-start-lg" tabindex="-1" id="navbarType" aria-labelledby="navbarType">
+            <div class="offcanvas-header d-flex d-lg-none">
+                <div class="d-flex">
+                    <img class="mr-2" src="assets/images/logo.png">
+                    <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+                </div>
+            </div>
+            <div class="offcanvas-body p-lg-0">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="index.html#" data-bs-toggle="dropdown">Hosting</a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item text-white" href="web-hosting.html">Web Hosting <span class="d-block">UK servers</span></a></li>
+                          <li><a class="dropdown-item text-white" href="reseller-hosting.html">Reseller Hosting <span class="d-block">UK Resellers</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.php">Contact</a>
+                    </li>
+                    <div class="button">
+                        <div class="dropdown">
+                            <a href="index.html#" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="assets/images/user.svg"> Login</a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="#">
+                                <li><a class="dropdown-item text-white" href="https://hostmeerkat.co.uk/clients/login">Client Area <span class="d-block">Billing and Support</span></a></li>
+                                <li><a class="dropdown-item text-white" href="index.html#">Web Panel <span class="d-block">cPanel Management</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+    <!-- Header -->
+     <div class="header">
+        <div class="container ">
+            <div class="row d-flex justify-content-between">
+                <div class="col-lg-6 col-12 d-flex align-items-center">
+                    <div>
+                        <h2 class="header_h2 mb-2">High-Speed & <span class="blue">Reliable</span> Web Hosting</h2>
+                        <p class="header_p mb-4">Power your website with SSD-powered hosting servers, blazing-fast load speeds, instant deployment, and complete administrative control — built for performance, security, and scalability.</p>
+                        <div class="button">
+                            <a href="web-hosting.html" class="btn">View Plans <img src="assets/images/arrow-right.svg"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12 d-flex align-items-center justify-content-center ani-padding">
+                    <div class="hmk-hero" id="heroAnimation">
+ 
+  <div class="hp-scene">
+    <svg viewBox="0 0 560 600" xmlns="http://www.w3.org/2000/svg">
+ 
+<defs>
+  <linearGradient id="faceT" x1="0" y1="0" x2="0.55" y2="1">
+    <stop offset="0" stop-color="#56709a"/><stop offset="1" stop-color="#33445f"/>
+  </linearGradient>
+  <linearGradient id="topInner" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#3d5276"/><stop offset="1" stop-color="#2a3a55"/>
+  </linearGradient>
+  <linearGradient id="faceL" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#34466a"/><stop offset="1" stop-color="#1d2a44"/>
+  </linearGradient>
+  <linearGradient id="faceR" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#202d49"/><stop offset="1" stop-color="#0f1729"/>
+  </linearGradient>
+  <linearGradient id="unitL" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#3f547c"/><stop offset="1" stop-color="#243250"/>
+  </linearGradient>
+  <linearGradient id="unitR" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#27365a"/><stop offset="1" stop-color="#141d33"/>
+  </linearGradient>
+  <linearGradient id="seam" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9bf3fb"/><stop offset="0.5" stop-color="#16d3e0"/>
+    <stop offset="1" stop-color="#2f7bff"/>
+  </linearGradient>
+  <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2f7bff"/><stop offset="0.5" stop-color="#16d3e0"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#16d3e0" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#bdf3fa" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#16d3e0" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="aiGauge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9bf3fb"/><stop offset="0.5" stop-color="#16d3e0"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <clipPath id="frontClip">
+    <polygon points="404.0,178.0 280.0,238.0 280.0,470.0 404.0,410.0"/>
+    <polygon points="280.0,238.0 156.0,178.0 156.0,410.0 280.0,470.0"/>
+  </clipPath>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="26"/>
+  </filter>
+  <filter id="glow" x="-120%" y="-120%" width="340%" height="340%">
+    <feGaussianBlur stdDeviation="3.4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+ 
+      <g filter="url(#soft)">
+<ellipse cx="200" cy="220" rx="150" ry="150" fill="#2f7bff" opacity=".34" class="amb a1"/>
+<ellipse cx="400" cy="360" rx="140" ry="140" fill="#16d3e0" opacity=".30" class="amb a2"/>
+<ellipse cx="300" cy="470" rx="160" ry="90" fill="#8b5cf6" opacity=".22" class="amb a3"/>
+</g>
+<path id="orbit" d="M58,492 A222,104 0 1 0 502,492 A222,104 0 1 0 58,492 Z" fill="none" stroke="url(#ringGrad)" stroke-width="1.6" opacity=".55"/>
+<ellipse cx="280" cy="492" rx="196" ry="92" fill="none" stroke="rgba(120,170,255,.16)" stroke-width="1"/>
+<ellipse cx="280" cy="476" rx="150" ry="46" fill="#02060f" opacity=".62" filter="url(#soft)"/>
+<polygon points="404.0,178.0 280.0,238.0 280.0,470.0 404.0,410.0" fill="url(#faceR)"/>
+<polygon points="280.0,238.0 156.0,178.0 156.0,410.0 280.0,470.0" fill="url(#faceL)"/>
+<polygon points="280.0,118.0 404.0,178.0 280.0,238.0 156.0,178.0" fill="url(#faceT)"/>
+<polygon points="404.0,189.6 280.0,249.6 280.0,286.6 404.0,226.6" fill="url(#unitR)"/>
+<line x1="404.0" y1="189.6" x2="280.0" y2="249.6" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="404.0" y1="226.6" x2="280.0" y2="286.6" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="384.2" y1="208.8" x2="327.1" y2="236.4" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="214.8" x2="327.1" y2="242.4" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="220.7" x2="327.1" y2="248.3" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="226.6" x2="327.1" y2="254.2" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="280.0,249.6 156.0,189.6 156.0,226.6 280.0,286.6" fill="url(#unitL)"/>
+<line x1="280.0" y1="249.6" x2="156.0" y2="189.6" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="280.0" y1="286.6" x2="156.0" y2="226.6" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="235.4" y1="237.6" x2="175.8" y2="208.8" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="243.6" x2="175.8" y2="214.8" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="249.5" x2="175.8" y2="220.7" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="255.4" x2="175.8" y2="226.6" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="404.0,230.8 280.0,290.8 280.0,327.8 404.0,267.8" fill="url(#unitR)"/>
+<line x1="404.0" y1="230.8" x2="280.0" y2="290.8" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="404.0" y1="267.8" x2="280.0" y2="327.8" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="384.2" y1="250.0" x2="327.1" y2="277.6" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="256.0" x2="327.1" y2="283.6" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="261.9" x2="327.1" y2="289.5" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="267.8" x2="327.1" y2="295.4" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="280.0,290.8 156.0,230.8 156.0,267.8 280.0,327.8" fill="url(#unitL)"/>
+<line x1="280.0" y1="290.8" x2="156.0" y2="230.8" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="280.0" y1="327.8" x2="156.0" y2="267.8" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="235.4" y1="278.8" x2="175.8" y2="250.0" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="284.8" x2="175.8" y2="256.0" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="290.7" x2="175.8" y2="261.9" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="296.6" x2="175.8" y2="267.8" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="404.0,272.0 280.0,332.0 280.0,369.0 404.0,309.0" fill="url(#unitR)"/>
+<line x1="404.0" y1="272.0" x2="280.0" y2="332.0" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="404.0" y1="309.0" x2="280.0" y2="369.0" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="384.2" y1="291.2" x2="327.1" y2="318.8" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="297.2" x2="327.1" y2="324.8" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="303.1" x2="327.1" y2="330.7" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="309.0" x2="327.1" y2="336.6" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="280.0,332.0 156.0,272.0 156.0,309.0 280.0,369.0" fill="url(#unitL)"/>
+<line x1="280.0" y1="332.0" x2="156.0" y2="272.0" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="280.0" y1="369.0" x2="156.0" y2="309.0" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="235.4" y1="320.0" x2="175.8" y2="291.2" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="326.0" x2="175.8" y2="297.2" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="331.9" x2="175.8" y2="303.1" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="337.8" x2="175.8" y2="309.0" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="404.0,313.2 280.0,373.2 280.0,410.2 404.0,350.2" fill="url(#unitR)"/>
+<line x1="404.0" y1="313.2" x2="280.0" y2="373.2" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="404.0" y1="350.2" x2="280.0" y2="410.2" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="384.2" y1="332.4" x2="327.1" y2="360.0" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="338.4" x2="327.1" y2="366.0" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="344.3" x2="327.1" y2="371.9" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="350.2" x2="327.1" y2="377.8" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="280.0,373.2 156.0,313.2 156.0,350.2 280.0,410.2" fill="url(#unitL)"/>
+<line x1="280.0" y1="373.2" x2="156.0" y2="313.2" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="280.0" y1="410.2" x2="156.0" y2="350.2" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="235.4" y1="361.2" x2="175.8" y2="332.4" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="367.2" x2="175.8" y2="338.4" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="373.1" x2="175.8" y2="344.3" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="379.0" x2="175.8" y2="350.2" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="404.0,354.4 280.0,414.4 280.0,451.4 404.0,391.4" fill="url(#unitR)"/>
+<line x1="404.0" y1="354.4" x2="280.0" y2="414.4" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="404.0" y1="391.4" x2="280.0" y2="451.4" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="384.2" y1="373.6" x2="327.1" y2="401.2" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="379.6" x2="327.1" y2="407.2" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="385.5" x2="327.1" y2="413.1" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="384.2" y1="391.4" x2="327.1" y2="419.0" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<polygon points="280.0,414.4 156.0,354.4 156.0,391.4 280.0,451.4" fill="url(#unitL)"/>
+<line x1="280.0" y1="414.4" x2="156.0" y2="354.4" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<line x1="280.0" y1="451.4" x2="156.0" y2="391.4" stroke="rgba(0,0,0,.45)" stroke-width="1.4"/>
+<line x1="235.4" y1="402.4" x2="175.8" y2="373.6" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="408.4" x2="175.8" y2="379.6" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="414.3" x2="175.8" y2="385.5" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="235.4" y1="420.2" x2="175.8" y2="391.4" stroke="rgba(0,0,0,.4)" stroke-width="2"/>
+<line x1="280" y1="238" x2="280" y2="470" stroke="url(#seam)" stroke-width="2.4" filter="url(#glow)" class="seam"/>
+<polygon points="280.0,130.0 379.2,178.0 280.0,226.0 180.8,178.0" fill="url(#topInner)"/>
+<ellipse cx="294.9" cy="161.2" rx="64" ry="20" fill="#dff1ff" opacity=".18" filter="url(#soft)"/>
+<line x1="270.1" y1="149.2" x2="218.0" y2="174.4" stroke="rgba(0,0,0,.32)" stroke-width="2.2"/>
+<line x1="285.0" y1="156.4" x2="232.9" y2="181.6" stroke="rgba(0,0,0,.32)" stroke-width="2.2"/>
+<line x1="299.8" y1="163.6" x2="247.8" y2="188.8" stroke="rgba(0,0,0,.32)" stroke-width="2.2"/>
+<line x1="314.7" y1="170.8" x2="262.6" y2="196.0" stroke="rgba(0,0,0,.32)" stroke-width="2.2"/>
+<line x1="329.6" y1="178.0" x2="277.5" y2="203.2" stroke="rgba(0,0,0,.32)" stroke-width="2.2"/>
+<circle cx="280.0" cy="206.8" r="11" fill="none" stroke="#16d3e0" stroke-width="2.4" filter="url(#glow)" class="seam"/>
+<circle cx="280.0" cy="206.8" r="3.4" fill="#9bf3fb"/>
+<polyline points="156.0,178.0 280.0,118.0 404.0,178.0" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.6"/>
+<line x1="280" y1="118" x2="280" y2="238" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+<g clip-path="url(#frontClip)"><rect class="scan" x="120" y="0" width="320" height="150" fill="url(#scanGrad)"/></g>
+<circle cx="304.8" cy="256.1" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:0.00s"/>
+<circle cx="304.8" cy="256.1" r="2.7" fill="#22d07e" class="led" style="animation-delay:0.00s"/>
+<circle cx="314.1" cy="251.6" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:0.37s"/>
+<circle cx="314.1" cy="251.6" r="2.7" fill="#16d3e0" class="led" style="animation-delay:0.37s"/>
+<circle cx="323.4" cy="247.1" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:0.74s"/>
+<circle cx="323.4" cy="247.1" r="2.7" fill="#ffb13d" class="led" style="animation-delay:0.74s"/>
+<circle cx="267.6" cy="262.1" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:1.11s"/>
+<circle cx="267.6" cy="262.1" r="2.7" fill="#22d07e" class="led" style="animation-delay:1.11s"/>
+<circle cx="258.3" cy="257.6" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:1.48s"/>
+<circle cx="258.3" cy="257.6" r="2.7" fill="#16d3e0" class="led" style="animation-delay:1.48s"/>
+<circle cx="249.0" cy="253.1" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:1.85s"/>
+<circle cx="249.0" cy="253.1" r="2.7" fill="#ffb13d" class="led" style="animation-delay:1.85s"/>
+<circle cx="304.8" cy="297.3" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:2.22s"/>
+<circle cx="304.8" cy="297.3" r="2.7" fill="#22d07e" class="led" style="animation-delay:2.22s"/>
+<circle cx="314.1" cy="292.8" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:0.19s"/>
+<circle cx="314.1" cy="292.8" r="2.7" fill="#16d3e0" class="led" style="animation-delay:0.19s"/>
+<circle cx="323.4" cy="288.3" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:0.56s"/>
+<circle cx="323.4" cy="288.3" r="2.7" fill="#ffb13d" class="led" style="animation-delay:0.56s"/>
+<circle cx="267.6" cy="303.3" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:0.93s"/>
+<circle cx="267.6" cy="303.3" r="2.7" fill="#22d07e" class="led" style="animation-delay:0.93s"/>
+<circle cx="258.3" cy="298.8" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:1.30s"/>
+<circle cx="258.3" cy="298.8" r="2.7" fill="#16d3e0" class="led" style="animation-delay:1.30s"/>
+<circle cx="249.0" cy="294.3" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:1.67s"/>
+<circle cx="249.0" cy="294.3" r="2.7" fill="#ffb13d" class="led" style="animation-delay:1.67s"/>
+<circle cx="304.8" cy="338.5" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:2.04s"/>
+<circle cx="304.8" cy="338.5" r="2.7" fill="#22d07e" class="led" style="animation-delay:2.04s"/>
+<circle cx="314.1" cy="334.0" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:0.01s"/>
+<circle cx="314.1" cy="334.0" r="2.7" fill="#16d3e0" class="led" style="animation-delay:0.01s"/>
+<circle cx="323.4" cy="329.5" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:0.38s"/>
+<circle cx="323.4" cy="329.5" r="2.7" fill="#ffb13d" class="led" style="animation-delay:0.38s"/>
+<circle cx="267.6" cy="344.5" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:0.75s"/>
+<circle cx="267.6" cy="344.5" r="2.7" fill="#22d07e" class="led" style="animation-delay:0.75s"/>
+<circle cx="258.3" cy="340.0" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:1.12s"/>
+<circle cx="258.3" cy="340.0" r="2.7" fill="#16d3e0" class="led" style="animation-delay:1.12s"/>
+<circle cx="249.0" cy="335.5" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:1.49s"/>
+<circle cx="249.0" cy="335.5" r="2.7" fill="#ffb13d" class="led" style="animation-delay:1.49s"/>
+<circle cx="304.8" cy="379.7" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:1.86s"/>
+<circle cx="304.8" cy="379.7" r="2.7" fill="#22d07e" class="led" style="animation-delay:1.86s"/>
+<circle cx="314.1" cy="375.2" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:2.23s"/>
+<circle cx="314.1" cy="375.2" r="2.7" fill="#16d3e0" class="led" style="animation-delay:2.23s"/>
+<circle cx="323.4" cy="370.7" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:0.20s"/>
+<circle cx="323.4" cy="370.7" r="2.7" fill="#ffb13d" class="led" style="animation-delay:0.20s"/>
+<circle cx="267.6" cy="385.7" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:0.57s"/>
+<circle cx="267.6" cy="385.7" r="2.7" fill="#22d07e" class="led" style="animation-delay:0.57s"/>
+<circle cx="258.3" cy="381.2" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:0.94s"/>
+<circle cx="258.3" cy="381.2" r="2.7" fill="#16d3e0" class="led" style="animation-delay:0.94s"/>
+<circle cx="249.0" cy="376.7" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:1.31s"/>
+<circle cx="249.0" cy="376.7" r="2.7" fill="#ffb13d" class="led" style="animation-delay:1.31s"/>
+<circle cx="304.8" cy="420.9" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:1.68s"/>
+<circle cx="304.8" cy="420.9" r="2.7" fill="#22d07e" class="led" style="animation-delay:1.68s"/>
+<circle cx="314.1" cy="416.4" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:2.05s"/>
+<circle cx="314.1" cy="416.4" r="2.7" fill="#16d3e0" class="led" style="animation-delay:2.05s"/>
+<circle cx="323.4" cy="411.9" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:0.02s"/>
+<circle cx="323.4" cy="411.9" r="2.7" fill="#ffb13d" class="led" style="animation-delay:0.02s"/>
+<circle cx="267.6" cy="426.9" r="6.5" fill="#22d07e" opacity=".35" class="led-h" style="animation-delay:0.39s"/>
+<circle cx="267.6" cy="426.9" r="2.7" fill="#22d07e" class="led" style="animation-delay:0.39s"/>
+<circle cx="258.3" cy="422.4" r="6.5" fill="#16d3e0" opacity=".35" class="led-h" style="animation-delay:0.76s"/>
+<circle cx="258.3" cy="422.4" r="2.7" fill="#16d3e0" class="led" style="animation-delay:0.76s"/>
+<circle cx="249.0" cy="417.9" r="6.5" fill="#ffb13d" opacity=".35" class="led-h" style="animation-delay:1.13s"/>
+<circle cx="249.0" cy="417.9" r="2.7" fill="#ffb13d" class="led" style="animation-delay:1.13s"/>
+<circle cx="235" cy="227" r="2.2" fill="#bfe6ff" class="dust" style="animation-delay:3.9s;animation-duration:6.4s"/>
+<circle cx="344" cy="198" r="2.2" fill="#bfe6ff" class="dust" style="animation-delay:3.5s;animation-duration:10.5s"/>
+<circle cx="179" cy="169" r="1.6" fill="#bfe6ff" class="dust" style="animation-delay:2.6s;animation-duration:6.3s"/>
+<circle cx="116" cy="367" r="1.6" fill="#bfe6ff" class="dust" style="animation-delay:5.0s;animation-duration:6.6s"/>
+<circle cx="184" cy="181" r="2.8" fill="#bfe6ff" class="dust" style="animation-delay:3.5s;animation-duration:6.2s"/>
+<circle cx="183" cy="173" r="2.8" fill="#bfe6ff" class="dust" style="animation-delay:5.2s;animation-duration:7.4s"/>
+<circle cx="143" cy="426" r="1.6" fill="#bfe6ff" class="dust" style="animation-delay:3.4s;animation-duration:8.8s"/>
+<circle cx="419" cy="242" r="1.6" fill="#bfe6ff" class="dust" style="animation-delay:3.5s;animation-duration:9.2s"/>
+<circle cx="260" cy="199" r="2.8" fill="#bfe6ff" class="dust" style="animation-delay:4.3s;animation-duration:8.8s"/>
+<circle r="4.5" fill="#16d3e0" filter="url(#glow)"><animateMotion dur="7s" begin="0s" repeatCount="indefinite" rotate="auto"><mpath href="#orbit"/></animateMotion></circle>
+<circle r="4.5" fill="#22d07e" filter="url(#glow)"><animateMotion dur="10s" begin="-4s" repeatCount="indefinite" rotate="auto"><mpath href="#orbit"/></animateMotion></circle>
+    </svg>
+  </div>
+ 
+  <!-- NEW: AI Optimisation card (replaces the old Page Speed card) -->
+  <div class="hp-card card-ai">
+    <div class="hp-gauge">
+      <svg viewBox="0 0 46 46">
+        <circle class="g-track" cx="23" cy="23" r="20"/>
+        <circle class="g-fill"  cx="23" cy="23" r="20"/>
+      </svg>
+      <span class="g-num">98</span>
+    </div>
+    <div class="tx">
+      <b><span class="spark"></span>Ultra Fast</b>
+      <span>Performance tuned</span>
+    </div>
+  </div>
+ 
+  <div class="hp-card card-ssl">
+    <div class="ic"><i class="fas fa-shield-halved"></i></div>
+    <div class="tx"><b>SSL Secured</b><span>HTTPS active</span></div>
+  </div>
+ 
+  <div class="hp-card card-up">
+    <div class="ic"><i class="fas fa-chart-line"></i></div>
+    <div class="tx"><b>99.9% Uptime</b><span>Last 30 days</span></div>
+  </div>
+ 
+  <div class="hp-pill"><span class="dot"></span> UK Data Centre · London</div>
+ 
+</div>
+</div>
+            </div>
+        </div>
+    </div>
+    <!-- Features -->
+      <div class="container pb-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-orange d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-lightning-charge fs-5"></i>
+            </div>
+            <h4 class="feature-title">Ultra Fast</h4>
+            <p class="feature-text">
+              SSD-powered performance, low latency connectivity, ensuring ultra-fast website loading.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-green d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-shield-lock fs-5"></i>
+            </div>
+            <h4 class="feature-title">99% Network Uptime</h4>
+            <p class="feature-text">
+              Reliable connectivity, 99% Network uptime, ensuring seamless
+              online operations.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-blue d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-globe fs-5"></i>
+            </div>
+            <h4 class="feature-title">Data Protection</h4>
+            <p class="feature-text">
+              Protecting sensitive data with rigorous security measures to
+              prevent unauthorized access.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="feature-card">
+            <div
+              class="icon-box icon-purple d-flex justify-content-center align-items-center"
+            >
+              <i class="bi bi-headset fs-5"></i>
+            </div>
+            <h4 class="feature-title">24/7 Tech Support</h4>
+            <p class="feature-text">
+              Continuous support ensures swift resolution of technical issues
+              anytime, anywhere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game Products -->
+ <section class="hmk-pricing-section py-5" id="pricing">
+    <div class="container-fluid container-custom">
+
+        <div class="row mb-5">
+            <div class="col-lg-7 mx-auto text-center">
+                <h2 class="hmk-pricing-title">
+                    Choose Your Perfect Plan
+                </h2>
+
+                <p class="hmk-pricing-subtitle">
+                    Flexible pricing options designed to scale with your business
+                </p>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center align-items-center gap-3 mb-5 flex-wrap">
+            <ul class="nav nav-pills hmk-toggle-wrap p-1" role="tablist">
+                <li class="nav-item">
+                    <button class="nav-link active hmk-toggle-btn"
+                            id="monthly-tab"
+                            data-bs-toggle="pill"
+                            data-bs-target="#hmk-monthly"
+                            type="button"
+                            role="tab">
+                        Monthly
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link hmk-toggle-btn"
+                            id="yearly-tab"
+                            data-bs-toggle="pill"
+                            data-bs-target="#hmk-yearly"
+                            type="button"
+                            role="tab">
+                        Yearly
+                    </button>
+                </li>
+            </ul>
+
+            <!-- <span class="hmk-save-badge">-17% Off</span> -->
+        </div>
+
+        <div class="tab-content">
+
+            <!-- MONTHLY -->
+            <div class="tab-pane fade show active" id="hmk-monthly" role="tabpanel">
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="hmk-price-card hmk-card-purple">
+                            <div class="hmk-card-top">
+                                <div class="hmk-icon-box hmk-icon-box  ">
+                                    <i class="fas fa-server hmk-btn-purple "></i>
+                                </div>
+
+                                <div>
+                                    <h3 class="hmk-plan-name">Starter</h3>
+                                    <p class="hmk-plan-text">Perfect for personal websites</p>
+                                </div>
+                            </div>
+
+                            <div class="hmk-mini-tags">
+                                <span>cPanel</span>
+                                <span class="hmk-btn-purple">10GB SSD</span>
+                                <span>100GB BW</span>
+                                <span>1 Website</span>
+                            </div>
+
+                            <div class="hmk-price-wrap">
+                                <span class="hmk-price">£5</span>
+                                <span class="hmk-price-small">/month</span>
+                            </div>
+
+                            <p class="hmk-year-text">Or Yearly for £50/Year</p>
+
+                            <div class="hmk-divider"></div>
+
+                            <h6 class="hmk-feature-title">FEATURES INCLUDED:</h6>
+
+                            <ul class="hmk-feature-list ">
+                                <li><i class="fas fa-check-circle purple"></i> 10 GB NVMe SSD Storage</li>
+                                <li><i class="fas fa-check-circle purple"></i> 100 GB Bandwidth</li>
+                                <li><i class="fas fa-check-circle purple"></i> 1 Website</li>
+                                <li><i class="fas fa-check-circle purple"></i> 24/7 Support</li>
+                            </ul>
+
+                            <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-starter-10"
+                               class="hmk-order-btn hmk-btn-purple">
+                                ORDER NOW
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="hmk-price-card hmk-card-blue hmk-popular-card">
+                            
+
+                            <div class="hmk-card-top">
+                                <div class="hmk-icon-box">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+
+                                <div>
+                                    <span class="d-flex flex-row gap-3">
+                                        <h3 class="hmk-plan-name">Business</h3>
+                                        <div class="hmk-popular-badge">MOST POPULAR</div>
+                                    </span>
+
+                                    <p class="hmk-plan-text">Ideal for growing businesses</p>
+                                </div>
+                                
+                            </div>
+
+                            <div class="hmk-mini-tags">
+                                <span>cPanel</span>
+                                <span class="hmk-btn-blue">30GB SSD</span>
+                                <span>Unlim BW</span>
+                                <span>5 Websites</span>
+                            </div>
+
+                            <div class="hmk-price-wrap">
+                                <span class="hmk-price">£12</span>
+                                <span class="hmk-price-small">/month</span>
+                            </div>
+
+                            <p class="hmk-year-text">Or Yearly for £120/Year</p>
+
+                            <div class="hmk-divider"></div>
+
+                            <h6 class="hmk-feature-title">FEATURES INCLUDED:</h6>
+
+                            <ul class="hmk-feature-list">
+                                <li><i class="fas fa-check-circle bluec"></i> 30 GB NVMe SSD Storage</li>
+                                <li><i class="fas fa-check-circle bluec"></i> Unlimited Bandwidth</li>
+                                <li><i class="fas fa-check-circle bluec"></i> 5 Websites</li>
+                                <li><i class="fas fa-check-circle bluec"></i> Daily Backups</li>
+                                <li><i class="fas fa-check-circle bluec"></i> Priority Support</li>
+                            </ul>
+
+                            <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-business-30gb"
+                               class="hmk-order-btn hmk-btn-blue">
+                                ORDER NOW
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="hmk-price-card hmk-card-orange">
+                            <div class="hmk-card-top">
+                                <div class="hmk-icon-box">
+                                    <i class="fas fa-cubes"></i>
+                                </div>
+
+                                <div>
+                                    <h3 class="hmk-plan-name">Pro</h3>
+                                    <p class="hmk-plan-text">For high-traffic websites</p>
+                                </div>
+                            </div>
+
+                            <div class="hmk-mini-tags">
+                                <span>cPanel</span>
+                                <span class="hmk-btn-orange">60GB SSD</span>
+                                <span>Unlim BW</span>
+                                <span>Dedicated IP</span>
+                            </div>
+
+                            <div class="hmk-price-wrap">
+                                <span class="hmk-price">£21</span>
+                                <span class="hmk-price-small">/month</span>
+                            </div>
+
+                            <p class="hmk-year-text">Or Yearly for £250/Year</p>
+
+                            <div class="hmk-divider"></div>
+
+                            <h6 class="hmk-feature-title">FEATURES INCLUDED:</h6>
+
+                            <ul class="hmk-feature-list">
+                                <li><i class="fas fa-check-circle orange"></i> 60 GB NVMe SSD Storage</li>
+                                <li><i class="fas fa-check-circle orange"></i> Unlimited Everything</li>
+                                <li><i class="fas fa-check-circle orange"></i> Dedicated IP</li>
+                                <li><i class="fas fa-check-circle orange"></i> Advanced Security</li>
+                            </ul>
+
+                            <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-pro-60"
+                               class="hmk-order-btn hmk-btn-orange">
+                                ORDER NOW
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- YEARLY -->
+            <div class="tab-pane fade" id="hmk-yearly" role="tabpanel">
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="hmk-price-card hmk-card-purple">
+                            <div class="hmk-card-top">
+                                <div class="hmk-icon-box">
+                                    <i class="fas fa-server"></i>
+                                </div>
+
+                                <div>
+                                    <h3 class="hmk-plan-name">Starter</h3>
+                                    <p class="hmk-plan-text">Perfect for personal websites</p>
+                                </div>
+                            </div>
+
+                            <div class="hmk-mini-tags">
+                                <span>cPanel</span>
+                               <span class="hmk-btn-purple">10GB SSD</span>
+                                <span>100GB BW</span>
+                                <span>1 Website</span>
+                            </div>
+
+                            <div class="hmk-price-wrap">
+                                <span class="hmk-price">£50</span>
+                                <span class="hmk-price-small">/year</span>
+                            </div>
+
+                            <p class="hmk-year-text">Or Monthly for £5/Month</p>
+
+                            <div class="hmk-divider"></div>
+
+                            <h6 class="hmk-feature-title">FEATURES INCLUDED:</h6>
+
+                            <ul class="hmk-feature-list">
+                                <li><i class="fas fa-check-circle purple"></i> 10 GB NVMe SSD Storage</li>
+                                <li><i class="fas fa-check-circle purple"></i> 100 GB Bandwidth</li>
+                                <li><i class="fas fa-check-circle purple"></i> 1 Website</li>
+                                <li><i class="fas fa-check-circle purple"></i> 24/7 Support</li>
+                            </ul>
+
+                            <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-starter-10"
+                               class="hmk-order-btn hmk-btn-purple">
+                                ORDER NOW
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="hmk-price-card hmk-card-blue hmk-popular-card">
+                            
+
+                            <div class="hmk-card-top">
+                                <div class="hmk-icon-box">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+
+                                <div>
+                                <span class="d-flex flex-row gap-3">
+                                        <h3 class="hmk-plan-name">Business</h3>
+                                        <div class="hmk-popular-badge">MOST POPULAR</div>
+                                    </span>
+                                    <p class="hmk-plan-text">Ideal for growing businesses</p>
+                                </div>
+                            </div>
+
+                            <div class="hmk-mini-tags">
+                                <span>cPanel</span>
+                                 <span class="hmk-btn-blue">30GB SSD</span>
+                                <span>Unlim BW</span>
+                                <span>5 Websites</span>
+                            </div>
+
+                            <div class="hmk-price-wrap">
+                                <span class="hmk-price">£120</span>
+                                <span class="hmk-price-small">/year</span>
+                            </div>
+
+                            <p class="hmk-year-text">Or Monthly for £12/Month</p>
+
+                            <div class="hmk-divider"></div>
+
+                            <h6 class="hmk-feature-title">FEATURES INCLUDED:</h6>
+
+                            <ul class="hmk-feature-list">
+                                <li><i class="fas fa-check-circle bluec"></i> 30 GB NVMe SSD Storage</li>
+                                <li><i class="fas fa-check-circle bluec"></i> Unlimited Bandwidth</li>
+                                <li><i class="fas fa-check-circle bluec"></i> 5 Websites</li>
+                                <li><i class="fas fa-check-circle bluec"></i> Daily Backups</li>
+                                <li><i class="fas fa-check-circle bluec"></i> Priority Support</li>
+                            </ul>
+
+                            <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-business-30gb"
+                               class="hmk-order-btn hmk-btn-blue">
+                                ORDER NOW
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="hmk-price-card hmk-card-orange">
+                            <div class="hmk-card-top">
+                                <div class="hmk-icon-box">
+                                    <i class="fas fa-cubes"></i>
+                                </div>
+
+                                <div>
+                                    <h3 class="hmk-plan-name">Pro</h3>
+                                    <p class="hmk-plan-text">For high-traffic websites</p>
+                                </div>
+                            </div>
+
+                            <div class="hmk-mini-tags">
+                                <span>cPanel</span>
+                                 <span class="hmk-btn-orange">60GB SSD</span>
+                                <span>Unlim BW</span>
+                                <span>Dedicated IP</span>
+                            </div>
+
+                            <div class="hmk-price-wrap">
+                                <span class="hmk-price">£250</span>
+                                <span class="hmk-price-small">/year</span>
+                            </div>
+
+                            <p class="hmk-year-text">Or Monthly for £21/Month</p>
+
+                            <div class="hmk-divider"></div>
+
+                            <h6 class="hmk-feature-title">FEATURES INCLUDED:</h6>
+
+                            <ul class="hmk-feature-list">
+                                <li><i class="fas fa-check-circle orange"></i> 60 GB NVMe SSD Storage</li>
+                                <li><i class="fas fa-check-circle orange"></i> Unlimited Everything</li>
+                                <li><i class="fas fa-check-circle orange"></i> Dedicated IP</li>
+                                <li><i class="fas fa-check-circle orange"></i> Advanced Security</li>
+                            </ul>
+
+                            <a href="https://hostmeerkat.co.uk/clients/store/uk-hosting-uk-server-london/uk-pro-60"
+                               class="hmk-order-btn hmk-btn-orange">
+                                ORDER NOW
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Free Website Migration Section -->
+<section class="hmk-migration-section" id="free-migration">
+    <div class="container-fluid container-custom">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <div class="hmk-section-copy">
+                    <span class="hmk-section-kicker">Free Website Migration</span>
+                    <h2 class="hmk-migration-title">Move to HostMeerkat Without the Hassle</h2>
+                    <p class="hmk-migration-subtitle">
+                        Switching hosting should be simple. After you choose your plan, our support team can help move your website files, databases and emails across to your new HostMeerkat account with care.
+                    </p>
+                    <a href="web-hosting.html" class="hmk-section-btn">View Hosting Plans <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="hmk-migration-steps">
+                    <div class="hmk-migration-card">
+                        <div class="hmk-migration-icon hmk-icon-dark"><i class="fas fa-box-open"></i></div>
+                        <div>
+                            <h3>Choose Your Hosting Plan</h3>
+                            <p>Select the HostMeerkat package that fits your website, from Starter through to Business or Pro.</p>
+                        </div>
+                    </div>
+
+                    <div class="hmk-migration-card">
+                        <div class="hmk-migration-icon hmk-icon-blue"><i class="fas fa-headset"></i></div>
+                        <div>
+                            <h3>Send Us Your Migration Request</h3>
+                            <p>Open a support ticket and share the basic access details we need to safely begin the transfer.</p>
+                        </div>
+                    </div>
+
+                    <div class="hmk-migration-card">
+                        <div class="hmk-migration-icon hmk-icon-green"><i class="fas fa-rocket"></i></div>
+                        <div>
+                            <h3>We Move, Check & Launch</h3>
+                            <p>Our team helps transfer the website, checks the setup and guides you through going live on HostMeerkat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Hosting FAQ Section -->
+<section class="hmk-faq-section" id="hosting-faq">
+    <div class="container-fluid container-custom">
+        <div class="hmk-faq-wrap">
+            <div class="hmk-faq-intro">
+                <span class="hmk-section-kicker">Quick Answers</span>
+                <h2 class="hmk-faq-title">Hosting Questions, Answered</h2>
+                <p class="hmk-faq-subtitle">
+                    Simple answers to help customers choose the right plan and understand what is included before ordering.
+                </p>
+                <div class="hmk-faq-help-card">
+                    <div class="hmk-faq-help-icon"><i class="fas fa-headset"></i></div>
+                    <div>
+                        <h3>Still unsure?</h3>
+                        <p>Our support team can help you choose the best plan for your website.</p>
+                        <a href="https://hostmeerkat.net/clients/login">Contact Support</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hmk-faq-list">
+                <details class="hmk-faq-item" open>
+                    <summary>Which hosting plan is best for me?</summary>
+                    <p>Starter is ideal for small websites, Business is better for growing sites, and Pro is built for larger websites that need more resources and performance.</p>
+                </details>
+
+                <details class="hmk-faq-item">
+                    <summary>How quickly will my hosting be ready?</summary>
+                    <p>Most hosting accounts are activated quickly after ordering, so you can log in, connect your domain, upload files, and start building your website.</p>
+                </details>
+
+                <details class="hmk-faq-item">
+                    <summary>Can I upgrade my plan later?</summary>
+                    <p>Yes. You can start with a smaller package and upgrade later as your website grows, without needing to rebuild your site from scratch.</p>
+                </details>
+
+                <details class="hmk-faq-item">
+                    <summary>Do the plans include useful website tools?</summary>
+                    <p>Yes. Plans are designed to include practical hosting tools such as cPanel access, NVMe SSD storage, email features, and website management options.</p>
+                </details>
+
+                <details class="hmk-faq-item">
+                    <summary>Will my website be secure?</summary>
+                    <p>HostMeerkat hosting is built with security, reliable infrastructure, backups, and support in mind to help keep your website protected and online.</p>
+                </details>
+
+                <details class="hmk-faq-item">
+                    <summary>What if I need help after ordering?</summary>
+                    <p>You can contact support through the client area if you need help with setup, hosting questions, technical issues, or choosing the right next step.</p>
+                </details>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Payment Methods Section -->
+<section class="hmk-payment-section" id="payment-methods">
+    <div class="container-fluid container-custom">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <div class="hmk-section-copy">
+                    <span class="hmk-section-kicker">Payment Methods</span>
+                    <h2 class="hmk-payment-title">Simple, Secure Payments for Your Hosting</h2>
+                    <p class="hmk-payment-subtitle">
+                        Pay for your HostMeerkat hosting plan using trusted checkout options. We support major cards and PayPal so customers can order quickly and securely.
+                    </p>
+                    <a href="#pricing" class="hmk-section-btn hmk-payment-btn">Choose a Plan <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="hmk-payment-grid">
+                    <div class="hmk-payment-card"><i class="fab fa-cc-mastercard"></i><span>Mastercard</span></div>
+                    <div class="hmk-payment-card"><i class="fab fa-cc-visa"></i><span>Visa</span></div>
+                    <div class="hmk-payment-card"><i class="fab fa-cc-amex"></i><span>American Express</span></div>
+                    <div class="hmk-payment-card"><i class="fab fa-cc-discover"></i><span>Discover</span></div>
+                    <div class="hmk-payment-card"><i class="fab fa-paypal"></i><span>PayPal</span></div>
+                    <div class="hmk-payment-card hmk-payment-card-highlight"><i class="fas fa-lock"></i><span>Secure Checkout</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer class="py-5 container-md mt-0">
+        <div class="container-fluid ">
+        <div class="row footer_links">
+            <div class="col-md-8">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="web-hosting.html">Web Hosting</a></li>
+                            <li><a href="reseller-hosting.html">Reseller Hosting</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-4">
+                        <h4>Useful links</h4>
+                        <ul>
+                           
+                            <li><a href="https://clients.hostmeerkat.co.uk/login">Client Area</a></li>
+                          
+                        </ul>
+                    </div>
+                    <div class="col-sm-4">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="index.html#">Contact us</a></li>
+                            <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 footer_about  ">
+                <div class="d-flex mb-2">
+                    <img class="mr-2" src="assets/images/logo.png">
+                    <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+                </div>
+            </div>
+
+</footer>
+<div class="footer_bottom py-2 pt-3 pb-3 container-md">
+    <div class="container-fluid container-custom">
+        <div class="row d-flex justify-content-between">
+            <div class="col-lg-6 col-sm-4 d-flex justify-content-between">
+                <div class="d-flex align-items-center me-auto footer-right">
+                    <img src="assets/images/paymethod.png" height="30">
+                </div>
+            </div>
+            <div class="col-lg-6 col-sm-8 d-flex align-items-center">
+                <div class="d-flex align-items-center ms-auto footer-left pt-md-0 pt-4 ">
+                    <p class="mb-0">&copy; 2026 HostMeerkat.co.uk. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+            
+
+
+<script>
+// document.addEventListener("DOMContentLoaded", function () {
+
+//     const hero = document.getElementById("heroAnimation");
+
+//     if (!hero) return;
+
+//     const isMobile = window.innerWidth <= 768;
+
+//     document.addEventListener("mousemove", function (e) {
+
+//         if(isMobile) return;
+
+//         const x = (window.innerWidth / 2 - e.pageX) / 40;
+//         const y = (window.innerHeight / 2 - e.pageY) / 40;
+
+//         hero.style.transform =
+//         `scale(1) rotateY(${-x}deg) rotateX(${y}deg)`;
+//     });
+
+//     document.addEventListener("mouseleave", function () {
+
+//         if(isMobile){
+//             hero.style.transform = "scale(.58)";
+//         }else{
+//             hero.style.transform = "scale(1) rotateY(0deg) rotateX(0deg)";
+//         }
+
+//     });
+
+// });
+ </script>
+<script src="https://smartaiotools.com/server-icon.js">
+</script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+  var hero = document.getElementById("heroAnimation");
+  if (!hero) return;
+ 
+  function isTouch(){ return window.innerWidth <= 991; }
+ 
+  document.addEventListener("mousemove", function (e) {
+    if (isTouch()) return;
+    var x = (window.innerWidth / 2 - e.pageX) / 40;
+    var y = (window.innerHeight / 2 - e.pageY) / 40;
+    hero.style.transform = "rotateY(" + (-x) + "deg) rotateX(" + y + "deg)";
+  });
+ 
+  document.addEventListener("mouseleave", function () {
+    hero.style.transform = "rotateY(0deg) rotateX(0deg)";
+  });
+ 
+  // make sure no leftover transform sticks when resizing down to mobile
+  window.addEventListener("resize", function () {
+    if (isTouch()) hero.style.transform = "none";
+  });
+});
+</script>
+
+  
+
+            
+    <!-- Jquery v3.6.1 -->
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap v5.2.1 -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8" crossorigin="anonymous"></script>
+
+    <!-- OWL Slider v2.3.4 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <!-- Sweet Alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Web Site Cookie -->
+    <script src="https://cdn.websitepolicies.io/lib/cookieconsent/cookieconsent.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="./assets/js/custom.js"></script>
+  
+    <script>
+    // Products  //
+    jQuery("#products").owlCarousel({autoplay:!1,rewind:!0,margin:20,mouseDrag:!1,nav:!0,dots:!1,navText:['<span class="btn" aria-label="Previous">Previous</span>','<span class="btn" aria-label="Next">Next</span>'],lazyLoad:!0,responsive:{0:{items:1},576:{items:2},768:{items:2},1024:{items:3},1366:{items:4}}});
+    // Reviews //
+    jQuery("#reviews").owlCarousel({autoplay:!0,rewind:!0,margin:20,mouseDrag:!0,nav:!1,dots:!1,lazyLoad:!0,responsive:{0:{items:1},576:{items:2},768:{items:2},1024:{items:3},1366:{items:3}}});
+    </script>
+</body>
+</html>

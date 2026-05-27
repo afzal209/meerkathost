@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us – HostMeerkat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+
+
+    <!-- SEO for Homepage -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:locale" content="en_us"/>
+    <meta name="og:description" content="" />
+    <meta name="keywords" content="">
+    <meta name="theme-color" content="#2b2f32"/>
+    <meta property="og:site_name" content="HostMeerKat"/>
+    <meta property="og:url" content="https://hostmeerkat.co.uk"/>
+    <meta name="og:image" content="https://hostmeerkat.cloud/assets/images/ogimage.png"/>
+    <meta name="og:image:width" content="1200">
+    <meta name="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png"/>
+
+    <!-- Bootstrap v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+
+    <!-- Poppins Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"> 
+
+    <!-- OWL Slider v2.3.4 -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    
+    <!--fontawsome-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/customize.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary:           #3B82F6;
+      --primary-gradient:  linear-gradient(135deg, #3B82F6, #06B6D4);
+      --accent-gradient:   linear-gradient(135deg, #2f86ff 0%, #7b61ff 55%, #00d4ff 100%);
+      --dark-bg:           #0B1120;
+      --dark-secondary:    #0F172A;
+      --dark-card:         rgba(255,255,255,0.06);
+      --dark-card-hover:   rgba(255,255,255,0.08);
+      --border-color:      rgba(255,255,255,0.13);
+      --border-glow:       rgba(47,134,255,0.22);
+      --text-light:        #F8FAFC;
+      --text-muted:        #CBD5E1;
+      --radius:            14px;
+      --shadow-soft:       0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    html { scroll-behavior: smooth; overflow-x: clip; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--dark-bg);
+      color: var(--text-light);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ── GRID NOISE OVERLAY ── */
+    /*body::before {*/
+    /*  content: '';*/
+    /*  position: fixed;*/
+    /*  inset: 0;*/
+    /*  background-image:*/
+    /*    linear-gradient(rgba(255,255,255,.015) 1px, transparent 1px),*/
+    /*    linear-gradient(90deg, rgba(255,255,255,.015) 1px, transparent 1px);*/
+    /*  background-size: 48px 48px;*/
+    /*  pointer-events: none;*/
+    /*  z-index: 0;*/
+    /*}*/
+
+    /* ── HERO ── */
+    .about-hero {
+      position: relative;
+      padding: clamp(64px, 10vw, 100px) 0 clamp(60px, 9vw, 96px);
+      background:
+        radial-gradient(ellipse 80% 60% at 50% -10%, rgba(47,134,255,0.18), transparent),
+        radial-gradient(circle at 80% 70%, rgba(123,97,255,0.10), transparent 50%),
+        var(--dark-secondary);
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .about-hero::after {
+      content: '';
+      position: absolute;
+      bottom: -1px; left: 0; right: 0;
+      height: 80px;
+      background: linear-gradient(to bottom, transparent, var(--dark-bg));
+      pointer-events: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Badge */
+    .badge-custom {
+      background: rgba(59,130,246,0.15);
+      color: var(--primary);
+      padding: 0.375rem 0.875rem;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .badge-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--primary);
+      animation: pulseDot 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pulseDot {
+      0%,100% { opacity:1; transform:scale(1); }
+      50% { opacity:0.4; transform:scale(1.5); }
+    }
+
+    /* Hero layout */
+    .hero-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin-top: 3rem;
+    }
+
+    .hero-heading {
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-heading .heading-gradient {
+      background: var(--primary-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      margin-bottom: 2.5rem;
+      max-width: 440px;
+    }
+
+    /* Container for the stats cards */
+.hero-stats {
+  display: grid;
+  /* Creates a fluid layout: 2 columns on small screens, 4 on desktop */
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* Individual Stat Cards */
+.stat-pill {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.stat-pill:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(96, 165, 250, 0.5);
+  transform: translateY(-5px);
+}
+
+.stat-pill strong {
+  font-size: 2rem;
+  color: #3b82f6; /* Matching your neon blue accent */
+  margin-bottom: 0.25rem;
+}
+
+.stat-pill span {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+    /* Hero right visual */
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-img-card {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+    }
+
+    .hero-img-card img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.55) saturate(1.3);
+    }
+
+    .hero-img-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(47,134,255,0.2), transparent 60%);
+      z-index: 1;
+    }
+
+    /* Animated border */
+    .hero-img-card::after {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: 25px;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(47,134,255,0), rgba(47,134,255,0.9), rgba(114,92,255,0.95), rgba(0,212,255,0.8), rgba(47,134,255,0));
+      background-size: 300% 300%;
+      animation: borderFlow 6s linear infinite;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    @keyframes borderFlow {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .float-badge {
+      position: absolute;
+      bottom: -18px;
+      left: 28px;
+      background: rgba(15,23,42,0.92);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      backdrop-filter: blur(12px);
+      z-index: 3;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    }
+
+    .float-badge-icon {
+      width: 40px; height: 40px;
+      background: var(--primary-gradient);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .float-badge-text strong { display: block; font-size: 0.95rem; font-weight: 700; color: #fff; }
+    .float-badge-text span  { font-size: 0.75rem; color: var(--text-muted); }
+
+    /* ── SECTION COMMONS ── */
+    section { padding: clamp(60px, 10vw, 100px) 0; position: relative; z-index: 1; }
+
+    .section-label {
+      display: inline-block;
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+      line-height: 1.75;
+      max-width: 520px;
+    }
+
+    /* ── MISSION 3-COL ── */
+    .mission-section {
+      background: var(--dark-secondary);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .mission-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+    }
+
+    .mission-card::after {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: calc(var(--radius) + 1px);
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(47,134,255,0), rgba(47,134,255,0.9), rgba(114,92,255,0.95), rgba(0,212,255,0.8), rgba(47,134,255,0));
+      background-size: 300% 300%;
+      animation: borderFlow 6s linear infinite;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+
+    .mission-card:hover { transform: translateY(-6px); border-color: transparent; }
+    .mission-card:hover::after { opacity: 1; }
+
+    .mission-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: rgba(59,130,246,0.12);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 1.2rem;
+      color: var(--primary);
+    }
+
+    .mission-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+      color: #fff;
+    }
+
+    .mission-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ── INFRASTRUCTURE ── */
+    .infra-section { background: var(--dark-bg); }
+
+    .infra-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .infra-media {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 25px 70px rgba(0,0,0,0.4);
+    }
+
+    .infra-media img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.5) saturate(1.4);
+    }
+
+    .infra-media::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(47,134,255,0.15), transparent);
+      z-index: 1;
+    }
+
+    .infra-media::after {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: 25px;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(47,134,255,0), rgba(47,134,255,0.9), rgba(114,92,255,0.95), rgba(0,212,255,0.8), rgba(47,134,255,0));
+      background-size: 300% 300%;
+      animation: borderFlow 6s linear infinite;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    .dc-badge {
+      display: inline-block;
+      background: rgba(37,99,235,0.15);
+      color: #3b82f6;
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.2rem;
+    }
+
+    .dc-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 2rem;
+    }
+
+    .dc-feature {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--dark-card);
+      border: 1px solid var(--border-color);
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: var(--text-light);
+      transition: border-color .3s, transform .3s;
+    }
+
+    .dc-feature:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-2px);
+    }
+
+    .dc-feature-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--primary);
+      flex-shrink: 0;
+      box-shadow: 0 0 8px rgba(59,130,246,0.6);
+    }
+
+    /* ── FEATURES 3-COL ── */
+    .features-section {
+      background: var(--dark-secondary);
+      border-top: 1px solid var(--border-color);
+    }
+
+    .features-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: end;
+      margin-bottom: 3rem;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .glass-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 2rem;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+    }
+
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      width: 180px; height: 180px;
+      background: rgba(47,134,255,0.1);
+      filter: blur(60px);
+      top: -60px; right: -60px;
+      pointer-events: none;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-glow);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+    }
+
+    .feat-icon-box {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: rgba(59,130,246,0.12);
+      border: 1px solid rgba(59,130,246,0.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 1.2rem;
+      transition: transform .3s;
+    }
+
+    .glass-card:hover .feat-icon-box { transform: scale(1.1); }
+
+    .glass-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+      color: #fff;
+    }
+
+    .glass-card p {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .feat-list {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .feat-list li {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding: 5px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .feat-list li::before {
+      content: '✓';
+      color: var(--primary);
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    /* ── TEAM ── */
+    .team-section { background: var(--dark-bg); }
+
+    .team-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 3rem;
+      gap: 2rem;
+    }
+
+    .team-top .section-desc { margin: 0; max-width: 280px; text-align: right; }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    .team-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform .35s, border-color .35s, box-shadow .35s;
+    }
+
+    .team-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--border-glow);
+      box-shadow: 0 30px 70px rgba(0,0,0,0.4);
+    }
+
+    .team-card-banner {
+      height: 90px;
+      background: linear-gradient(135deg, #040b2d, #0d1e5b);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 0;
+      position: relative;
+    }
+
+    .team-avatar {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2f86ff, #7b61ff);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2rem;
+      border: 3px solid var(--dark-bg);
+      position: absolute;
+      bottom: -36px;
+    }
+
+    .team-card-body {
+      padding: 48px 1.2rem 1.5rem;
+      text-align: center;
+    }
+
+    .team-card-body strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 5px;
+      color: #fff;
+    }
+
+    .team-card-body span {
+      font-size: 0.78rem;
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    /* ── STATS BAND ── */
+  /* Container */
+.stats-band {
+  display: grid;
+  /* Automatically creates 1 column on mobile, 2 on tablets, 4 on desktop */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  background: linear-gradient(135deg, #0f172a 0%, #1e4bd1 100%);
+  padding: 2rem;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+/* Individual Cards (The 'creative' look from your image) */
+.stats-band-item {
+  background: rgba(255, 255, 255, 0.05); /* Slight glass effect */
+  padding: 2rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.stats-band-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+}
+.stats-band-section {
+  /* This creates the gap you want at the bottom */
+  margin-bottom: 3rem; 
+  
+  /* Optional: Add a subtle horizontal rule to emphasize the break */
+border: none !important;
+  box-shadow: none !important;
+}
+
+.stats-band-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.stats-band-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+}
+    /* ── CTA ── */
+    .cta-section { background: var(--dark-secondary); border-top: 1px solid var(--border-color); }
+
+    .cta-wrap {
+      background:
+        radial-gradient(circle at top right, rgba(47,134,255,0.15), transparent 50%),
+        var(--dark-card);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: clamp(2.5rem, 5vw, 4rem) clamp(2rem, 5vw, 5rem);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 3rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: 25px;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(47,134,255,0), rgba(47,134,255,0.9), rgba(114,92,255,0.95), rgba(0,212,255,0.8), rgba(47,134,255,0));
+      background-size: 300% 300%;
+      animation: borderFlow 6s linear infinite;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    .cta-wrap h2 {
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.75rem;
+    }
+
+    .cta-wrap p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .btn-gradient {
+      background: var(--primary-gradient);
+      border: none;
+      color: #fff;
+      padding: 0.85rem 1.8rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+      text-decoration: none;
+      transition: all .3s ease;
+      box-shadow: 0 10px 28px rgba(59,130,246,0.3);
+    }
+
+    .btn-gradient:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+      box-shadow: 0 18px 40px rgba(59,130,246,0.4);
+      color: #fff;
+    }
+
+    /* ── ANIMATIONS ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      animation: fadeUp .7s ease forwards;
+    }
+
+    @keyframes fadeUp { to { opacity:1; transform:translateY(0); } }
+    .d1 { animation-delay: .1s; }
+    .d2 { animation-delay: .2s; }
+    .d3 { animation-delay: .3s; }
+    .d4 { animation-delay: .4s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1023px) {
+      .hero-split       { grid-template-columns: 1fr; }
+      .hero-visual      { display: none; }
+      .infra-grid       { grid-template-columns: 1fr; }
+      .mission-grid     { grid-template-columns: 1fr 1fr; }
+      .features-top     { grid-template-columns: 1fr; }
+      .cta-wrap         { grid-template-columns: 1fr; text-align: center; }
+      .cta-wrap .btn-gradient { margin: 0 auto; }
+    }
+
+    @media (max-width: 767px) {
+      .mission-grid  { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: 1fr 1fr; }
+      .team-grid     { grid-template-columns: 1fr 1fr; }
+      .stats-band    { grid-template-columns: 1fr 1fr; padding: 16px; gap: 12px; }
+      .stats-band-item::after { display: none; }
+      .stats-band-item {
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 16px;
+        justify-content: flex-start;
+        padding: 16px;
+      }
+      .team-top { flex-direction: column; align-items: flex-start; }
+      .team-top .section-desc { text-align: left; max-width: 100%; }
+    }
+
+    @media (max-width: 540px) {
+      .features-grid { grid-template-columns: 1fr; }
+      .team-grid     { grid-template-columns: 1fr 1fr; }
+      .hero-stats    { gap: .75rem; }
+      .stat-pill     { min-width: 80px; }
+    }
+
+    @media (max-width: 400px) {
+      .team-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
+    }
+
+    .footer-section-bg{
+      padding: 0;
+    }
+
+    /* Client update: brighter text and better mobile readability */
+    .hero-desc,
+    .section-desc,
+    .mission-card p,
+    .glass-card p,
+    .feat-list li,
+    .cta-wrap p,
+    .stat-pill span,
+    .float-badge-text span,
+    .team-top .section-desc {
+      color: #CBD5E1 !important;
+    }
+
+    .mission-card,
+    .glass-card,
+    .team-card,
+    .stat-pill,
+    .cta-wrap,
+    .dc-feature {
+      background: rgba(255,255,255,0.065) !important;
+      border-color: rgba(255,255,255,0.14) !important;
+    }
+
+    .section-title,
+    .hero-heading,
+    .mission-card h3,
+    .glass-card h3,
+    .cta-wrap h2,
+    .team-card-body strong {
+      color: #ffffff !important;
+    }
+
+    .features-section,
+    .mission-section,
+    .cta-section {
+      border-color: rgba(255,255,255,0.12) !important;
+    }
+
+    @media (max-width: 767px) {
+      .about-hero {
+        padding-top: 70px;
+        padding-bottom: 70px;
+      }
+      .hero-heading {
+        font-size: clamp(2.05rem, 11vw, 2.75rem) !important;
+        line-height: 1.12;
+      }
+      .hero-desc,
+      .section-desc,
+      .mission-card p,
+      .glass-card p,
+      .cta-wrap p {
+        font-size: .96rem;
+        line-height: 1.8;
+      }
+      .stats-band-label {
+        color: rgba(255,255,255,.94) !important;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+    <!-- Sale Banner -->
+    <div class="sale_banner">
+    <div class="container-fluid container-custom">
+        <div class="row d-flex justify-content-between">
+            <div class="col-lg-4 d-flex align-items-center">
+                <div class="d-flex align-items-center mr-auto sale_banner-left">
+                    <span class="sale-l">15% Discount off First month</span>
+                </div>
+            </div>
+            <div class="col-lg-4 d-flex align-items-center">
+                <div class="d-flex align-items-center mx-auto sale_banner-center">
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-d" class="mr-1"></span>Days</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-h" class="mr-1"></span>Hours</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-m" class="mr-1"></span>Minutes</h6>
+                    </div>
+                    <div class="text-center">
+                        <h6 class="sale-i my-0 mx-2"><span id="sale-s" class="mr-1"></span>Seconds</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 d-flex justify-content-between">
+                <div class="d-flex align-items-center ms-auto sale_banner-right">
+                    <div class="sale-r" id="btnCode"><i class="fa-solid fa-paperclip"></i><span id="couponCode">Type15</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  
+</div>    
+    <div class="object_1 text-center">
+        <img src="assets/images/vector_object_1.png" class="img-fluid">
+    </div>
+    
+    <!-- Navbar -->
+    <nav id="fixedR" class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid container-custom">
+        <a class="navbar-brand text-white" href="index.html">
+            <div class="d-flex">
+                <img class="mr-2" src="assets/images/logo.png" alt="HostMeerkat">
+                <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarType" aria-controls="navbarType" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-start-lg" tabindex="-1" id="navbarType" aria-labelledby="navbarType">
+            <div class="offcanvas-header d-flex d-lg-none">
+                <div class="d-flex">
+                    <img class="mr-2" src="assets/images/logo.png" alt="HostMeerkat">
+                    <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+                </div>
+            </div>
+            <div class="offcanvas-body p-lg-0">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link [HOME_ACTIVE]" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle [HOSTING_ACTIVE]" href="#" data-bs-toggle="dropdown">Hosting</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item text-white [WEB_ACTIVE]" href="web-hosting.html">Web Hosting <span class="d-block">UK servers</span></a></li>
+                            <li><a class="dropdown-item text-white [RESELLER_ACTIVE]" href="reseller-hosting.html">Reseller Hosting <span class="d-block">UK Resellers</span></a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link [CONTACT_ACTIVE]" href="contact.php">Contact</a>
+                    </li>
+                    <div class="button">
+                        <div class="dropdown">
+                            <a href="#" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><img src="assets/images/user.svg" alt="User"> Login</a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item text-white" href="https://clients.hostmeerkat.co.uk/login">Client Area <span class="d-block">Billing and Support</span></a></li>
+                                <li><a class="dropdown-item text-white" href="#">Web Panel <span class="d-block">cPanel Management</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+   
+
+  <!-- ─── HERO ─────────────────────────────── -->
+  <section class="about-hero">
+    <div class="container">
+      <div style="text-align:center; margin-bottom: 2.5rem;">
+        
+        <h1 class="hero-heading fade-up d1" style="text-align:center; max-width: 14ch; margin: 0 auto 0;">
+          Hosting Built for<br><span class="heading-gradient">Speed, Trust &amp; Scale</span>
+        </h1>
+      </div>
+
+      <div class="hero-split">
+        <!-- Left -->
+        <div class="fade-up d2">
+          <p class="hero-desc">
+            HostMeerkat is a top provider of blazing-fast, reliable web hosting
+            tailored for businesses, developers, and individuals. Enjoy 99.9% uptime,
+            24/7 expert support, and a robust infrastructure that scales with you.
+          </p>
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <strong>99.9%</strong>
+              <span>Uptime SLA</span>
+            </div>
+            <div class="stat-pill">
+              <strong>24/7</strong>
+              <span>Expert Support</span>
+            </div>
+            <div class="stat-pill">
+              <strong>10K+</strong>
+              <span>Clients</span>
+            </div>
+            <div class="stat-pill">
+              <strong>5★</strong>
+              <span>Avg. Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="hero-visual fade-up d3">
+          <div class="hero-img-card">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&q=80" alt="Data Center"/>
+          </div>
+          <div class="float-badge">
+            <div class="float-badge-icon">🌐</div>
+            <div class="float-badge-text">
+              <strong>UK Servers</strong>
+              <span>Low latency · High speed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── STATS BAND ────────────────────────── -->
+  <div class="stats-band-section">
+    <div class="container">
+      <div class="stats-band">
+        <div class="stats-band-item">
+          <div class="stats-band-value">SSL</div>
+          <div class="stats-band-label">Free SSL Security</div>
+        </div>
+        <div class="stats-band-item">
+          <div class="stats-band-value">SSD</div>
+          <div class="stats-band-label">NVMe SSD Storage</div>
+        </div>
+        <div class="stats-band-item">
+          <div class="stats-band-value">Shield</div>
+          <div class="stats-band-label">Advanced DDoS Protection</div>
+        </div>
+        <div class="stats-band-item">
+          <div class="stats-band-value">1 Click</div>
+          <div class="stats-band-label">Instant Deployment</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── MISSION ───────────────────────────── -->
+  <section class="mission-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom: 3rem;">
+        <span class="section-label">Our Foundations</span>
+        <h2 class="section-title" style="margin:0 auto;">What Drives Us</h2>
+      </div>
+      <div class="mission-grid">
+        <div class="mission-card">
+          <div class="mission-icon">🚀</div>
+          <h3>Our Mission</h3>
+          <p>To empower every website owner with infrastructure that's fast, resilient, and scales with their ambitions — at a price that's always fair.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">🔒</div>
+          <h3>Our Commitment</h3>
+          <p>We stand behind every hosting plan with industry-leading DDoS protection, daily backups, and transparent service-level agreements.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">💡</div>
+          <h3>Our Vision</h3>
+          <p>A web where every business, big or small, has access to enterprise-grade infrastructure — without the enterprise price tag or complexity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── INFRASTRUCTURE ────────────────────── -->
+  <section class="infra-section">
+    <div class="container">
+      <div class="infra-grid">
+        <!-- Image left -->
+        <div class="infra-media fade-up">
+          <img src="assets/images/data center.png" alt="Enterprise Datacenter"/>
+        </div>
+        <!-- Content right -->
+        <div class="fade-up d1">
+          <span class="dc-badge">Premium Infrastructure</span>
+          <h2 class="section-title">Enterprise Grade<br>Datacenters</h2>
+          <p class="section-desc">
+            Our hosting infrastructure is powered by high-performance enterprise servers
+            designed for speed, stability, and maximum uptime. We use modern hardware,
+            optimised networking, and advanced monitoring systems to deliver reliable
+            hosting performance for every customer.
+          </p>
+          <div class="dc-features">
+            <div class="dc-feature"><span class="dc-feature-dot"></span>High Performance Hardware</div>
+            <div class="dc-feature"><span class="dc-feature-dot"></span>Advanced Security Protection</div>
+            <div class="dc-feature"><span class="dc-feature-dot"></span>Optimised Network Speed</div>
+            <div class="dc-feature"><span class="dc-feature-dot"></span>99.9% Uptime Reliability</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FEATURES ─────────────────────────── -->
+  <section class="features-section">
+    <div class="container">
+      <div class="features-top">
+        <div>
+          <span class="section-label">What We Offer</span>
+          <h2 class="section-title">Built for Performance<br>&amp; Safety</h2>
+        </div>
+        <p class="section-desc" style="margin:0;">
+          Every HostMeerkat plan includes the tools and protection your website needs
+          to stay online and run fast — no matter the traffic load.
+        </p>
+      </div>
+      <div class="features-grid">
+        <div class="glass-card">
+          <div class="feat-icon-box">🖥️</div>
+          <h3>High-Performance Datacenters</h3>
+          <p>Built for speed, stability, and reliability with modern hardware and network optimisation.</p>
+          <ul class="feat-list">
+            <li>Fast and stable hosting environment</li>
+            <li>Secure infrastructure and monitoring</li>
+            <li>Designed for uptime and performance</li>
+          </ul>
+        </div>
+        <div class="glass-card">
+          <div class="feat-icon-box">🛡️</div>
+          <h3>Advanced DDoS Protection</h3>
+          <p>Strong mitigation to keep your services online and secure from unwanted traffic.</p>
+          <ul class="feat-list">
+            <li>Protection against malicious traffic</li>
+            <li>Better service stability</li>
+            <li>Built for modern hosting needs</li>
+          </ul>
+        </div>
+        <div class="glass-card">
+          <div class="feat-icon-box">⚡</div>
+          <h3>Blazing Fast Speeds</h3>
+          <p>Low-latency UK servers and NVMe SSD storage ensure your site loads instantly.</p>
+          <ul class="feat-list">
+            <li>NVMe SSD storage</li>
+            <li>CDN-ready architecture</li>
+            <li>Optimised for Core Web Vitals</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TEAM ──────────────────────────────── -->
+  <section class="team-section">
+    <div class="container">
+      <div class="team-top">
+        <div>
+          <span class="section-label">The People</span>
+          <h2 class="section-title" style="margin-bottom:0;">Meet Our Team</h2>
+        </div>
+        <p class="section-desc">
+          A dedicated group of engineers and support specialists working around the clock for you.
+        </p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-card-banner">
+            <div class="team-avatar">👨‍💼</div>
+          </div>
+          <div class="team-card-body">
+            <strong>JOHN DOE</strong>
+            <span>CEO</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-card-banner" style="background:linear-gradient(135deg,#040b2d,#102b67);">
+            <div class="team-avatar" style="background:linear-gradient(135deg,#7b61ff,#2f86ff);">👨‍💻</div>
+          </div>
+          <div class="team-card-body">
+            <strong>DONALD COLE</strong>
+            <span>Operations Lead</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-card-banner" style="background:linear-gradient(135deg,#040b2d,#0d3b6e);">
+            <div class="team-avatar" style="background:linear-gradient(135deg,#06b6d4,#3b82f6);">🧑‍🔧</div>
+          </div>
+          <div class="team-card-body">
+            <strong>ALEX WRIGHT</strong>
+            <span>Support Engineer</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-card-banner" style="background:linear-gradient(135deg,#040b2d,#15357d);">
+            <div class="team-avatar" style="background:linear-gradient(135deg,#00d4ff,#2f86ff);">👨‍🔧</div>
+          </div>
+          <div class="team-card-body">
+            <strong>THOMAS LOPEZ</strong>
+            <span>Support Engineer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA ───────────────────────────────── -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-wrap">
+        <div>
+          <h2>Need to Know More?</h2>
+          <p>If you have any questions about any of our services, do not hesitate<br>to reach out by getting in contact with us. We are here to serve you!</p>
+        </div>
+        <a href="#" class="btn-gradient">Contact Us →</a>
+      </div>
+    </div>
+  </section>
+
+    <!-- Footer -->
+  <section class="footer-section-bg">
+      
+       <footer class="py-5 container-md  mt-0">
+        <div class="container-fluid ">
+        <div class="row footer_links">
+            <div class="col-md-8">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="web-hosting.html">Web Hosting</a></li>
+                            <li><a href="reseller-hosting.html">Reseller Hosting</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-4">
+                        <h4>Useful links</h4>
+                        <ul>
+                           
+                            <li><a href="https://clients.hostmeerkat.co.uk/login">Client Area</a></li>
+                          
+                        </ul>
+                    </div>
+                    <div class="col-sm-4">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="index.html#">Contact us</a></li>
+                            <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 footer_about  ">
+                <div class="d-flex mb-2">
+                    <img class="mr-2" src="assets/images/logo.png">
+                    <h2 class="mb-0 d-flex align-items-center">Host<span>Meerkat</span></h2>
+                </div>
+            </div>
+
+</footer>
+<div class="footer_bottom py-2 pt-3 pb-3 container-md">
+    <div class="container-fluid container-custom">
+        <div class="row d-flex justify-content-between">
+            <div class="col-lg-6 col-sm-4 d-flex justify-content-between">
+                <div class="d-flex align-items-center me-auto footer-right">
+                    <img src="assets/images/paymethod.png" height="30">
+                </div>
+            </div>
+            <div class="col-lg-6 col-sm-8 d-flex align-items-center">
+                <div class="d-flex align-items-center ms-auto footer-left pt-md-0 pt-4 ">
+                    <p class="mb-0">&copy; 2026 HostMeerkat.co.uk. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+          </section>
+
+
+      <!-- Jquery v3.6.1 -->
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap v5.2.1 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8" crossorigin="anonymous"></script>
+
+    <!-- OWL Slider v2.3.4 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <!-- Sweet Alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Web Site Cookie -->
+    <script src="https://cdn.websitepolicies.io/lib/cookieconsent/cookieconsent.min.js"></script>
+
+ <!-- icon cdn-->
+ <script src="https://unpkg.com/lucide@latest"></script>
+ 
+    <!-- Custom JS -->
+    <script src="./assets/js/custom.js"></script>
+
+<script>
+  lucide.createIcons();
+</script>
+
+    <script>
+    // Panel Preview //
+    jQuery("#panel").owlCarousel({autoplay:!1,rewind:!0,margin:0,mouseDrag: true,nav:false,dots:false,lazyLoad:!0,items:1});
+    </script>
+</body>
+</html>
