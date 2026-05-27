@@ -578,17 +578,18 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
   <section class="contact-hero">
     <div class="container text-center fade-up">
-      <div class="badge-custom">
-        <span class="badge-dot"></span> Get in Touch
-      </div>
+      
       <h1 class="hero-heading">Contact <span class="heading-gradient">Us</span></h1>
       <p class="hero-intro">
         Have a question about <strong>HostMeerkat</strong> hosting, billing, or migration?
         Our team is ready to help — reach out by form, email, or client area support.
       </p>
-      <a href="https://clients.hostmeerkat.co.uk/login" class="btn-touch">
+      <div class="button">
+<a href="https://clients.hostmeerkat.co.uk/login" class="btn">
         <i class="fa-solid fa-headset"></i> Client Support Portal
       </a>
+      </div>
+      
     </div>
   </section>
 
